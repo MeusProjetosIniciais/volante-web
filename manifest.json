@@ -1,11 +1,11 @@
 {
-    "name": "RotaControl",
-    "short_name": "RotaControl",
+    "name": "Hodora",
+    "short_name": "Hodora",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#050A12",
     "theme_color": "#1CC7EE",
-    "description": "Sua Rota, seu Controle. Ganhos, km, combustível e manutenção para motoristas de aplicativo.",
+    "description": "O número certo do seu dia. Ganhos, km, combustível e manutenção para motoristas de aplicativo.",
     "orientation": "any",
     "prefer_related_applications": false,
     "icons": [

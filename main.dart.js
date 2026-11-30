@@ -39753,7 +39753,7 @@ bbm(){var s=0,r=A.z(t.nc),q,p=2,o=[],n,m,l,k
 var $async$bbm=A.u(function(a,b){if(a===1){o.push(b)
 s=p}for(;;)switch(s){case 0:p=4
 s=7
-return A.q($.WA().mu("assets/branding/rotacontrol-mark.png"),$async$bbm)
+return A.q($.WA().mu("assets/branding/hodora-mark.png"),$async$bbm)
 case 7:n=b
 m=J.dz(J.bkN(n),n.byteOffset,n.byteLength)
 q=m
@@ -39781,13 +39781,13 @@ f=a3.b<=0
 e=f?"sem n\xfamero":a3.gyZ()
 d=B.o.X(a3.at)
 c=d.length===0
-b=c?"RotaControl":d
+b=c?"Hodora":d
 a=A.b([],t.gf)
 a0=A.bEa(!0,null,B.bwe,!1,!1,B.WP)
 a1=t.Xn
 a2=A.r(t.N,a1)
 a2.l(0,"/Author",new A.k9(A.a5U(b),B.jM,!0))
-a2.l(0,"/Creator",new A.k9(A.a5U("RotaControl"),B.jM,!0))
+a2.l(0,"/Creator",new A.k9(A.a5U("Hodora"),B.jM,!0))
 a2.l(0,"/Title",new A.k9(A.a5U("Recibo "+e),B.jM,!0))
 a2.l(0,"/Producer",new A.k9(A.a5U("https://github.com/DavBfr/dart_pdf"),B.jM,!0))
 p=new A.b9(Date.now(),0,!1).agK()
@@ -140045,7 +140045,7 @@ s[2]=s[2]*a
 s[1]=s[1]*a
 s[0]=s[0]*a}}
 A.a7s.prototype={
-i0(a,b){return new A.Ls(B.a3z,"RotaControl",A.bl5(B.bU),A.bl5(B.bJ),b.aJ($.ao7(),t.YX),B.qm,B.b8t,B.aDH,!1,null)}}
+i0(a,b){return new A.Ls(B.a3z,"Hodora",A.bl5(B.bU),A.bl5(B.bJ),b.aJ($.ao7(),t.YX),B.qm,B.b8t,B.aDH,!1,null)}}
 A.py.prototype={
 H(){return"AppMode."+this.b}}
 A.nS.prototype={}
@@ -140206,7 +140206,7 @@ for(s=0;s<6;++s)a.push(new A.TE(s,B.b8w[s],i))
 r=A.bnm(B.eD,a,g)
 a=e?16:24
 q=c.ok.w
-q=A.ao(A.b([B.a53,B.cE,new A.f5(1,B.c6,A.D("RotaControl",1,B.ar,i,i,q==null?i:q.l0(B.ae,-0.4),i,i,i),i)],b),B.J,B.v,B.aL,0)
+q=A.ao(A.b([B.a53,B.cE,new A.f5(1,B.c6,A.D("Hodora",1,B.ar,i,i,q==null?i:q.l0(B.ae,-0.4),i,i,i),i)],b),B.J,B.v,B.aL,0)
 p=A.b([],b)
 if(h.aJ($.beC(),t.y))B.m.L(p,A.b([B.bMh,B.k0],b))
 h=c.ax
@@ -140354,7 +140354,7 @@ A.bhg(s,0.15,B.a0j,B.uB,B.a9c)},
 $S:6}
 A.wg.prototype={
 G(a){var s=null,r=this.c,q=A.b5(r*0.22)
-return A.Br(q,new A.KB(A.bFy(s,s,new A.HX("assets/branding/rotacontrol-mark.png",s,s)),r,r,B.l0,B.a4t,"RotaControl",s),B.cB)}}
+return A.Br(q,new A.KB(A.bFy(s,s,new A.HX("assets/branding/hodora-mark.png",s,s)),r,r,B.l0,B.a4t,"Hodora",s),B.cB)}}
 A.t6.prototype={}
 A.I4.prototype={}
 A.a0e.prototype={
@@ -141404,12 +141404,12 @@ return B.A5},
 $S:783}
 A.Gz.prototype={
 G(a){var s,r,q,p=null,o=A.B(a).ok.r
-o=A.D("RotaControl",p,p,p,p,o==null?p:o.ec(B.ae),p,p,p)
+o=A.D("Hodora",p,p,p,p,o==null?p:o.ec(B.ae),p,p,p)
 s=A.B(a).ok.Q
 if(s==null)s=p
 else{r=A.B(a).ax
 q=r.rx
-s=s.K6(q==null?r.k3:q,0.3)}return A.E3(p,A.hL(A.a7(A.b([B.a56,B.bc,o,B.bL,A.D("Sua Rota, seu Controle",p,p,p,p,s,p,p,p),B.bc,B.a1f],t.p),B.J,B.v,B.aL),p,p),p)}}
+s=s.K6(q==null?r.k3:q,0.3)}return A.E3(p,A.hL(A.a7(A.b([B.a56,B.bc,o,B.bL,A.D("O n\xfamero certo do seu dia",p,p,p,p,s,p,p,p),B.bc,B.a1f],t.p),B.J,B.v,B.aL),p,p),p)}}
 A.GA.prototype={
 G(a){var s=null
 return A.E3(s,A.hL(new A.dr(B.Aq,new A.aU(B.uW,A.a7(A.b([B.adj,B.aP,A.D("N\xe3o foi poss\xedvel conectar",s,s,s,s,A.B(a).ok.r,B.dg,s,s),B.bn,A.D(this.c,s,s,s,s,A.B(a).ok.Q,B.dg,s,s),B.bc,A.iX(B.Dn,B.hb,this.d)],t.p),B.J,B.v,B.aL),s),s),s,s),s)}}
@@ -141613,22 +141613,22 @@ r=m==null?s:m.abv(r,B.aY,1.4)
 return A.bG(s,A.ao(A.b([n,B.cE,A.ar(A.D(this.e,s,s,s,s,r,s,s,s),1)],t.p),B.N,B.v,B.y,0),B.Q,s,new A.ba(q,s,o,p,s,s,B.a3),s,s,s,B.dX,s,s,s)}}
 A.agN.prototype={
 G(a){var s,r,q=null,p=A.B(a),o=p.ok,n=o.r
-n=A.D("RotaControl",q,q,q,q,n==null?q:n.l0(B.ae,-0.6),q,q,q)
+n=A.D("Hodora",q,q,q,q,n==null?q:n.l0(B.ae,-0.6),q,q,q)
 o=o.at
 if(o==null)o=q
 else{s=p.ax
 r=s.rx
 o=o.K6(r==null?s.k3:r,0.3)}s=t.p
-return A.ao(A.b([B.a54,B.aB,A.ar(A.a7(A.b([n,B.bi,A.D("Sua Rota, seu Controle",q,q,q,q,o,q,q,q)],s),B.N,B.v,B.aL),1)],s),B.J,B.v,B.y,0)}}
+return A.ao(A.b([B.a54,B.aB,A.ar(A.a7(A.b([n,B.bi,A.D("O n\xfamero certo do seu dia",q,q,q,q,o,q,q,q)],s),B.N,B.v,B.aL),1)],s),B.J,B.v,B.y,0)}}
 A.ad9.prototype={
 G(a){var s,r,q,p,o=null,n=A.B(a),m=n.ok,l=m.f
-l=A.D("RotaControl",o,o,o,o,l==null?o:l.l0(B.ae,-0.8),o,o,o)
+l=A.D("Hodora",o,o,o,o,l==null?o:l.l0(B.ae,-0.8),o,o,o)
 s=m.at
 if(s==null)s=o
 else{r=n.ax
 q=r.rx
 s=s.K6(q==null?r.k3:q,0.3)}r=t.p
-s=A.ao(A.b([B.a55,B.mj,A.a7(A.b([l,B.eu,A.D("Sua Rota, seu Controle",o,o,o,o,s,o,o,o)],r),B.N,B.v,B.aL)],r),B.J,B.v,B.y,0)
+s=A.ao(A.b([B.a55,B.mj,A.a7(A.b([l,B.eu,A.D("O n\xfamero certo do seu dia",o,o,o,o,s,o,o,o)],r),B.N,B.v,B.aL)],r),B.J,B.v,B.y,0)
 l=m.c
 l=A.D("Seu dia de trabalho,\nem n\xfameros.",o,o,o,o,l==null?o:l.aP5(46,1.06),o,o,o)
 m=m.y
@@ -145297,7 +145297,7 @@ $S:862}
 A.bdF.prototype={
 $1(a){var s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f=t.n_,e=A.b([],f),d=h.a
 if(d!=null)B.m.L(e,A.b([new A.a1S(A.bDr(d),B.a4s,46,46),new A.eE(12,g,g)],f))
-e.push(A.bfQ(A.wv(A.b([A.fX("RotaControl",B.bEb,g),new A.eE(g,2,g),A.fX("Sua Rota, seu Controle",B.mp,g)],f),B.hC)))
+e.push(A.bfQ(A.wv(A.b([A.fX("Hodora",B.bEb,g),new A.eE(g,2,g),A.fX("O n\xfamero certo do seu dia",B.mp,g)],f),B.hC)))
 d=h.b
 s=h.c
 e.push(A.wv(A.b([A.fX("RECIBO",B.bFW,g),new A.eE(g,3,g),A.fX(d,B.bG6,g),new A.eE(g,2,g),A.fX("Emitido em "+A.iV(s),B.a1I,g)],f),B.BF))
@@ -145333,7 +145333,7 @@ o.push(A.fX(e.charCodeAt(0)==0?e:e,B.bFs,B.bBE))
 o.push(new A.eE(g,34,g))
 o.push(new A.WO(B.a3g,A.IS(A.wv(A.b([A.IS(g,B.h4,g,0.8,g,g),new A.eE(g,5,g),A.fX(i,B.zf,g),new A.eE(g,1,g),A.fX("Motorista respons\xe1vel",B.a1I,g)],f),B.BG),g,g,g,g,240)))
 o.push(new A.a8J(1,B.CI,new A.eE(0,0,g)))
-o.push(A.IS(A.wv(A.b([A.fX("Documento gerado pelo RotaControl. Este recibo \xe9 um comprovante simples de presta\xe7\xe3o de servi\xe7o e n\xe3o substitui nota fiscal, recibo fiscal ou qualquer documento exigido por lei.",B.bEm,g),new A.eE(g,4,g),A.fX("Recibo "+d+" \xb7 emitido em "+A.iV(s)+" \xe0s "+B.o.cA(B.h.j(A.he(s)),2,"0")+":"+B.o.cA(B.h.j(A.yK(s)),2,"0"),B.bE3,g)],f),B.hC),g,B.a4r,g,B.a9W,g))
+o.push(A.IS(A.wv(A.b([A.fX("Documento gerado pelo Hodora. Este recibo \xe9 um comprovante simples de presta\xe7\xe3o de servi\xe7o e n\xe3o substitui nota fiscal, recibo fiscal ou qualquer documento exigido por lei.",B.bEm,g),new A.eE(g,4,g),A.fX("Recibo "+d+" \xb7 emitido em "+A.iV(s)+" \xe0s "+B.o.cA(B.h.j(A.he(s)),2,"0")+":"+B.o.cA(B.h.j(A.yK(s)),2,"0"),B.bE3,g)],f),B.hC),g,B.a4r,g,B.a9W,g))
 return A.wv(o,B.BH)},
 $S:863}
 A.N_.prototype={
@@ -146347,9 +146347,9 @@ m=A.bG(k,B.adl,B.Q,k,new A.ba(B.aX.bF(0.12),k,k,A.b5(11),k,k,B.a3),k,38,k,k,k,k,
 if(p)l=k
 else{l=b.rx
 l=q.eU(l==null?b.k3:l,1.5)}l=A.a7(A.b([A.ao(A.b([m,B.aB,A.ar(A.D("Apaga ve\xedculos, dias de trabalho, ganhos, abastecimentos, manuten\xe7\xf5es, pe\xe7as e recibos. Sua conta, seu perfil, suas plataformas, seus servi\xe7os de manuten\xe7\xe3o e suas prefer\xeancias de custo continuam.",k,k,k,k,l,k,k,k),1)],n),B.N,B.v,B.y,0),B.f5,A.iH(B.adI,B.bGQ,new A.aOo(this,a3,a4),A.bgG(k,k,k,k,k,k,k,k,k,B.aX,k,k,k,k,k,new A.b8(B.aX.bF(0.4),1,B.a5,-1),k,k,k,k))],n),B.N,B.v,B.y)
-o=A.D("RotaControl 1.0.0",k,k,k,k,o,k,k,k)
+o=A.D("Hodora 1.0.0",k,k,k,k,o,k,k,k)
 s=s.at
-a=A.D("Sua Rota, seu Controle",k,k,k,k,s==null?k:s.hs(a,B.aY,0.3),k,k,k)
+a=A.D("O n\xfamero certo do seu dia",k,k,k,k,s==null?k:s.hs(a,B.aY,0.3),k,k,k)
 if(p)s=k
 else{s=b.rx
 s=q.aF(s==null?b.k3:s)}s=A.b([o,B.bi,a,B.bn,A.D("Controle financeiro para motoristas de aplicativo. Flutter + Supabase.",k,k,k,k,s,k,k,k)],n)
